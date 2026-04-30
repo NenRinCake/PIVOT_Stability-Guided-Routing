@@ -5,7 +5,7 @@ set -ex
 PROMPT_TYPE="qwen25-math-cot"
 
 export CUDA_VISIBLE_DEVICES="0"
-MODEL_NAME_OR_PATH="/public/home/ljt/lzm/model/Qwen3-8B"
+MODEL_NAME_OR_PATH="Qwen3/Qwen3-8B"
 OUTPUT_DIR=${MODEL_NAME_OR_PATH}/math_eval
 
 SPLIT="test"

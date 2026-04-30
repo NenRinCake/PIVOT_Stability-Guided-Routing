@@ -29,8 +29,8 @@
 ## Quick Start
 ### Installation
 ```bash
-conda create -n DAR python==3.9
-conda activate DAR
+conda create -n DiSR python==3.9
+conda activate DiSR
 pip install -r requirements.txt
 ```
 

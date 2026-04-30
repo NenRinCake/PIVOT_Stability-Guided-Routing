@@ -1,4 +1,4 @@
-# Disagreement-Aware Repeated Sampling and Selective Rewriting for Complex Mathematical Reasoning
+# When to Vote, When to Rewrite: Disagreement-Guided Strategy Routing for Test-Time Scaling
 
 <div align="center">
 <img src="assets/pipeline.png">

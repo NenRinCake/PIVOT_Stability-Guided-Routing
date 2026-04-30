@@ -7,7 +7,7 @@ import time
 from vllm import LLM, SamplingParams
 from datetime import datetime
 from tqdm import tqdm
-
+from grader import math_equal
 import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM, LlamaForCausalLM
 
@@ -656,7 +656,7 @@ def main(llm, tokenizer, data_name, args):
                 ]
                 same_idx = [
                     i for i in range(min(len(results), len(check_results)))
-                    if results[i][0] == check_results[i][0]
+                    if math_equal(results[i][0], check_results[i][0])
                 ]
                 
                 print(f"diff_idx: {diff_idx}")

@@ -12,7 +12,7 @@
 <img src="assets/main_result.png">
 </div>
 
-> We select three methods for comparison: majority voting (majority), Best of N with outcome reward model (BoN), and [SCoP](https://github.com/Yue-LLM-Pit/SCoP/).
+> We select three methods for comparison: majority voting (Majority), dynamic voting (DV), Best of N with outcome reward model (BoN), and [SCoP](https://github.com/Yue-LLM-Pit/SCoP/).
 > Our experimental settings use a temperature of 0.6, a top-p value of 0.95, and a top-k value of 20.
 
 ### Lower Cost

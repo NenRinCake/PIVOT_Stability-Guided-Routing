@@ -157,9 +157,10 @@ If you find this work useful, please cite:
 
 ```bibtex
 @article{lin2026vote,
-  title   = {When to Vote, When to Rewrite: Disagreement-Guided Strategy Routing for Test-Time Scaling},
-  author  = {Lin, Zhimin and Ji, Yixin and Li, Jinpeng and Luo, Yu and Li, Dong and Fang, Junhua and Li, Juntao and Zhang, Min},
-  year    = {2026}
+  title={When to Vote, When to Rewrite: Disagreement-Guided Strategy Routing for Test-Time Scaling},
+  author={Lin, Zhimin and Ji, Yixin and Li, Jinpeng and Luo, Yu and Li, Dong and Fang, Junhua and Li, Juntao and Zhang, Min},
+  journal={arXiv preprint arXiv:2604.26644},
+  year={2026}
 }
 ```
 

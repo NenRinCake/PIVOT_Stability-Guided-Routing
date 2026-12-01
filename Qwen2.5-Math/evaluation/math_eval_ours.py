@@ -530,8 +530,17 @@ def main(llm, tokenizer, data_name, args):
 
             if check_epoch == 2:
                 print("Processing rewritten samples")
-                for prompt, output in zip(prompts, outputs):
-                    log_write(f"prompt: \n{prompt}\nnew_prompt: \n{output}\n\n\n\n")
+                # Record aggregate diagnostics only; do not persist rewrite text.
+                log_write({
+                    "rewrite_count": len(outputs),
+                    "unclosed_think_count": sum(
+                        "<think>" in output and "</think>" not in output
+                        for output in outputs
+                    ),
+                    "answer_marker_count": sum(
+                        "\\boxed" in remove_think_section(output) for output in outputs
+                    ),
+                })
                 full_prompts = []
                 current_prompts = []
                 prompts = [remove_think_section(output) for output in outputs]
@@ -554,7 +563,6 @@ def main(llm, tokenizer, data_name, args):
                     ]
                 current_prompts = [(i, prompt) for i, prompt in enumerate(input_prompts)]
                 prompts = [item[1] for item in current_prompts]
-                # print(f"first_prompts: {prompts[0]}")
                 outputs = llm.generate(
                     prompts,
                     SamplingParams(
@@ -576,7 +584,6 @@ def main(llm, tokenizer, data_name, args):
                     outputs, key=lambda x: int(x.request_id)
                 )
                 outputs = [output.outputs[0].text for output in outputs]
-                # print(f"outputs: {outputs}")
 
             remain_prompts = []
             remain_codes = []
